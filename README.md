@@ -7,7 +7,6 @@ Generates 3D graphs of mathematical functions by mapping function outputs to spa
 
 ## What Did I Learn
 - Function plotting in 3D space
-- Procedural cube generation
 - Coordinate-based transformations
 - Supports multiple mathematical functions and shapes
 
